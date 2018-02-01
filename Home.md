@@ -1,10 +1,10 @@
-# _Welcome_
-_Welcome to the Pelco VideoXpert Media Framework's wiki page. Here we will introduce the major components_
-_of the framework and how to use it._
 
-## _Examples_
+_Welcome to the Pelco VideoXpert Media Framework's wiki page. Here we will_
+_introduce the major components of the framework and how to use it._
 
-_In the following section you will find several code examples to help you with your experience with the framework._
-_It is recommended that you start with the first one and finish to the last._
+## _Getting Started_
 
-- [Rtsp Client](https://github.com/pelcointegrations/Pelco-Media/wiki/RTSP-Client-Examples)
+_In this section you will find information about the different features available in the framework._
+_It is recommended that you start from the first section and work your way down to the last._
+
+_- [Rtsp Client](https://github.com/pelcointegrations/Pelco-Media/wiki/RTSP-Client-Examples)_
